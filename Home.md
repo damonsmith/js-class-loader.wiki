@@ -1,1 +1,1 @@
-Welcome to the js-class-loader wiki!
+[Command line use]
