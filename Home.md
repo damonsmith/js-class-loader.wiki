@@ -1,6 +1,6 @@
 # JS-Class-Loader home
 
-What is it
+**What is it?**
 
 It is a javascript bundler, written in Java, that automatically detects your dependencies and builds you both a single bundle file as well as an HTML snippet of script tags that you can use in development. 
 
