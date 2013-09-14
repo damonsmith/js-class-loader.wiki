@@ -1,4 +1,4 @@
-# What is JS-Class-Loader?
+**What is JS-Class-Loader?**
 
 It is a javascript bundler, written in Java, that automatically detects your dependencies and builds you both a single bundle file as well as an HTML snippet of script tags that you can use in development. 
 
