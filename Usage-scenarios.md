@@ -1,4 +1,4 @@
-[Usage - Apache project](./#Usage---Apache-project)
+[Usage - Apache project](./Usage-scenarios#Usage---Apache-project)
 
 # Usage - command line
 
@@ -69,5 +69,4 @@ test
 test
 
 test
-
 
