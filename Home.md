@@ -20,7 +20,7 @@ It can be used as a java servlet, as a task in your build, as a command line pro
 
 3. It is very simple to integrate into your app or build
 
-4. Once it is working you can add, change or remove classes and modules without having to touch it or think about it.
+4. Once you've got it working you can add, change or remove classes and modules without having to touch it or think about it.
 
 **The disadvantages of this tool are:**
 
