@@ -1,8 +1,16 @@
+## Main areas in the Wiki:
+* [[Getting started]]
+* [[Usage scenarios]]
+* [[Example projects]]
+* [[Who is it aimed at?]]
+
 ## What is JS-Class-Loader?
 
-It is a javascript bundler, written in Java, that automatically detects your dependencies and builds you both a single bundle file as well as an HTML snippet of script tags that you can use in development. 
+It is a tool written in Java that looks at your javascript file trees, detects your dependencies and builds you both a single bundle file as well as an HTML snippet of script tags that you can use in development. 
 
-It can be used as a java servlet, as a task in your build, as a command line program, as a build step in your IDE or any other way you can think of.
+It can be used as a java servlet, as a task in your build, as a command line program, as a build step in your IDE or any other way you can think of. It is designed with a fast development process in mind, you should be able to save your javascript file, hit reload in your browser and see your changes with no delays or other faffing about required.
+
+## Advantages and disadvantages
 
 **The advantages of this tool are:**
 
