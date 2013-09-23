@@ -1,4 +1,4 @@
-[Usage - Apache project](./Usage-scenarios#Usage---Apache-project)
+[Usage - Apache project](./Usage-scenarios#usage---apache-project)
 
 # Usage - command line
 
