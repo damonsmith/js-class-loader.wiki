@@ -34,7 +34,7 @@ java -jar js-class-loader.jar \
 
 or you can both specify a config file and then override it with options.
 
-Options: 
+Options:<br />
 `-b=, --basePath=` - All other path arguments will be relative to this one, defaults to current directory.
 
 `-sp=, --sourcePaths=` - Comma separated list of source folders containing class files and folders.
@@ -52,6 +52,7 @@ Options:
 `-o=, --bundleOutput=` - File to write the bundle to, if not set then print to stdout.
 
 `-b= or --basePath=/some/folder` - this defaults to the current directory, all the other path arguments will be relative to this.
+
 `-sp= or --sourcePaths=js/*/src,lib/*` - this a list of path wildcards where the base javascript source 
 
 # Usage - Java web application
