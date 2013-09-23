@@ -27,18 +27,3 @@ It can be used as a java servlet, as a task in your build, as a command line pro
 1. It only works if you use a Java or C# style class/package to file/folder scheme. That means you can't just add ad-hoc bits of classes to any old file. Which is just plain old good discipline anyway. 
 
 2. It's a Java application. However there are plenty of examples of how to integrate this with other types of app server and/or editing tool. 
-
-## Example scenario - Java/maven web app
-
-In development mode - use JS-Class-Loader to include the script tag list for easy editing and debugging
-
-At build time - use the Maven mojo, run it from Ant or Gradle or run it via the command line from any other build tool to generate a static bundle of all of your required js.
-
-In production mode - use a single script tag pointing at the static bundle file which is generated at build time.
-
-## Example scenario - PHP web app
-
-In the IDE - add as a custom build step to Eclipse, IntelliJ or any other IDE to generate both the bundle and the list of script tags.
-
-In development mode - use a ?debug query param to include the list of script tags, and when the param is not there, include a single script tag pointing at the bundle js file.
-
