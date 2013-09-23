@@ -42,12 +42,3 @@ In the IDE - add as a custom build step to Eclipse, IntelliJ or any other IDE to
 
 In development mode - use a ?debug query param to include the list of script tags, and when the param is not there, include a single script tag pointing at the bundle js file.
 
-## Usage;
-
-This tool has been designed with large scale Java web applications in mind, however it can be useful for other projects, even simple hobby projects using only a web server.
-
-* [[Usage - Command line]]
-* [[Usage - Java web app]]
-* [[Usage - Maven]]
-* [[Usage - Non-Java web app]]
-* [[Usage - Apache/PHP project]]
