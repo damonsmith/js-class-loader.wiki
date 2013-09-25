@@ -69,7 +69,7 @@ The basic approach is to:
 
 4. Edit the properties file and set up the sourceFolders, seedFiles and/or seedClasses. If you use your own js functions for extending, namespacing and importing then you also need to add the regex configuration from the full properties file here: [full js-class-loader.properties](https://github.com/damonsmith/js-class-loader/blob/master/js-class-loader/src/main/resources/js-class-loader-default.properties)
 
-See [[Properties config]] for more info on the properties and how to set them up.
+See [[Configuration]] for more info on the properties and how to set them up.
  
 # Usage - Non Java web apps
 
