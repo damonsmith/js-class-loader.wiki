@@ -1,3 +1,5 @@
+These settings can be used either on the command line or inside a config file. For any real projects you should set up these settings once inside a js-class-loader.properties file.
+
 ###basePath
 
 This is the base folder of your web app, think of it as the location of your source index.html file. It defaults to the current folder and for Maven builds it defaults to the src/main/webapp folder. 
