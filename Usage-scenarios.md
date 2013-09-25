@@ -1,7 +1,7 @@
 ### Table of contents
 
 * [Usage - command line](./Usage-scenarios#usage---command-line)
-* [Usage - As a servlet](./Usage-scenarios#usage---usage-as-a-servlet)
+* [Usage - As a servlet](./Usage-scenarios#usage---as-a-servlet)
 * [Usage - Maven build](./Usage-scenarios#usage---maven-build)
 * [Usage - Non Java web apps](./Usage-scenarios#usage---non-java-web-apps)
 
