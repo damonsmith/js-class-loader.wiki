@@ -42,11 +42,11 @@ then JS-Class-Loader can parse it and will match the "com.myproject.ShoppingApp"
 
 ### scriptTagOutput
 
-The script tag html file is designed only to be used in dev, where you don't care about load time and just want js source in the browser to match the source file line-for-line.
+The script tag html file is designed only to be used in dev, where you don't care about the number of assets loaded and just want js source in the browser to match the source files line-for-line.
 
 This setting is the absolute path to generate the script tag html snippet file at. It defaults to gen/scripts.html, and for maven projects it defaults to target/<appname>/gen/scripts.html.
 
-If you use a relative path then it will be relative to the basePath, if you use an absolute path then it will be treated as such.
+If you use a relative path then it will be relative to the **basePath**, if you use an absolute path then it will be treated as such.
 
 ### bundleOutput
 
