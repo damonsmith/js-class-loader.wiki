@@ -50,11 +50,11 @@ The basic approach is to:
 1. add the js-class-loader dependency to your pom file
 
 2. add this to the plugins section of your pom file:
-`
+```xml
 <plugin>
     <groupId>larrymite.javascript</groupId>
     <artifactId>js-class-loader-mojo</artifactId>
-    <version>!! put release version here !!</version>
+    <version>put release version here</version>
     <executions>
         <execution>
             <goals>
@@ -63,13 +63,13 @@ The basic approach is to:
         </execution>
     </executions>
 </plugin>
-`
+```
 
 3. get a copy of the js-class-loader.properties file from here: [maven js-class-loader.properties](https://github.com/damonsmith/js-class-loader/blob/master/jscl-maven-build-example/src/main/resources/js-class-loader.properties) and put it in your src/main/resources folder.
 
 4. Edit the properties file and set up the sourceFolders, seedFiles and/or seedClasses. If you use your own js functions for extending, namespacing and importing then you also need to add the regex configuration from the full properties file here: [full js-class-loader.properties](https://github.com/damonsmith/js-class-loader/blob/master/js-class-loader/src/main/resources/js-class-loader-default.properties)
 
-See [[Maven properties config]] for more info on the properties and how to set them up.
+See [[Properties config]] for more info on the properties and how to set them up.
  
 # Usage - Non Java web apps
 
