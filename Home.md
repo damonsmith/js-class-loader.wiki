@@ -24,6 +24,6 @@ It can be used as a java servlet, as a task in your build, as a command line pro
 
 **The disadvantages of this tool are:**
 
-1. It only works if you use a Java or C# style class/package to file/folder scheme. That means you can't just add ad-hoc bits of classes to any old file. Which is just plain old good discipline anyway. 
+1. It only works if you structure your JS codebase in the Java style, where class names match filenames and namespaces match folders.
 
-2. It's a Java application. However there are plenty of examples of how to integrate this with other types of app server and/or editing tool. 
+2. It's written in Java. (it's easy to use in non-java web projects though)
