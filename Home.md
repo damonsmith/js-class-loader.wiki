@@ -1,6 +1,7 @@
 ## Main areas in the Wiki:
 * [[Getting started]]
 * [[Usage scenarios]]
+* [[Eclipse, IntelliJ and other IDEs]]
 * [[Configuration]]
 * [[Example projects]]
 * [[Who is it aimed at?]]
