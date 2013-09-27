@@ -5,4 +5,6 @@ Status of JSCL integration in IDEs:
 - **Eclipse with M2E** - add the xml from the maven-build-example to your pom and set up the config.
 - **Eclipse without M2E** - add a custom builder that runs JS-Class-Loader when building
 - **IntelliJ with a Maven project** - Save Maven process-resources as a build config and run it to generate bundle.
+- **IntelliJ without maven** - create a build config to run the command line bundler, run it to generate
+- **IntelliJ derivatives (WebStorm, PHPStorm, RubyMine, etc)** - as above, create a build config and run it when you want to generate.
 - **Visual Studio** - never tried it, if anyone wants to try porting to C# I'd be glad to help
