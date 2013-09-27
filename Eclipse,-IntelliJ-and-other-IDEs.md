@@ -2,7 +2,7 @@ JS-Class-Loader aims to work as an invisible extra build step, generating a bund
 For Eclipse without maven and other IDEs it's fairly straightforward to add a custom builder that runs when you save JS, each known way will be listed below, but none of them will be considered truly satisfactory until  you can add something to your build config that tells the IDE to generate the bundle. The only satisfactory workflow for new developers is to import the project, build it and run it, without having to setup extra builder configs.
 
 Status of JSCL integration in IDEs:
-- [x] **Eclipse with M2E** - add the xml from the maven-build-example to your pom and set up the config.
-- [x] **Eclipse without M2E** - add a custom builder that runs JS-Class-Loader when building
-- [x] **IntelliJ with a Maven project** - Save Maven process-resources as a build config and run it to generate bundle.
-- [x] **Visual Studio** - never tried it, if anyone wants to try porting to C# I'd be glad to help
+- **Eclipse with M2E** - add the xml from the maven-build-example to your pom and set up the config.
+- **Eclipse without M2E** - add a custom builder that runs JS-Class-Loader when building
+- **IntelliJ with a Maven project** - Save Maven process-resources as a build config and run it to generate bundle.
+- **Visual Studio** - never tried it, if anyone wants to try porting to C# I'd be glad to help
