@@ -1,6 +1,8 @@
-Before you get into integrating it into your build, server or IDE, you can try it out from the command line with these simple steps:
+JS-Class-Loader contains three different ways of creating js bundles. A command-line tool, a build plugin for Maven and some Java Servlets. It uses a properties file to configure folder locations, where to start, etc.
 
-* Step 0: Have Java 1.7 or later installed on your computer
+Before you get into integrating it into your build, server or IDE, here are some steps for trying it out on the command line first:
+
+* Step 0: Have Java 1.7 or later installed on your computer (so you can type java and something happens)
 
 * Step 1: Download the latest stable release of JS-Class-Loader from the releases page
 
@@ -20,4 +22,4 @@ Once you have it working you should see a load of javascript output. By default 
 
 * Step 8. add a new js class file somewhere and reference it from some already included code and then run the bundler again. You should see that the new class file has been added to the bundle list automatically, without you having to configure it or include it anywhere.
 
-* Step 9. See [[Usage scenarios]] for info on how to integrate the bundler properly with your project.
+For more detailed info see [[Usage scenarios]], it has info on different project types, IDEs, etc.
