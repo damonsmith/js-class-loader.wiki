@@ -2,7 +2,7 @@ Before you get into integrating it into your build, server or IDE, you can try i
 
 * Step 0: Have Java 1.7 or later installed on your computer
 
-* Step 1: Download the latest stable release from the releases page
+* Step 1: Download the latest stable release of JS-Class-Loader from the releases page
 
 * Step 2: unpack it somewhere handy, like ~/tmp
 
