@@ -52,7 +52,7 @@ The basic approach is to:
 2. add this to the plugins section of your pom file:
 ```xml
 <plugin>
-    <groupId>larrymite.javascript</groupId>
+    <groupId>com.larrymite</groupId>
     <artifactId>js-class-loader-mojo</artifactId>
     <version>put release version here</version>
     <executions>
