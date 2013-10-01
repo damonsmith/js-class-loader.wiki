@@ -8,7 +8,7 @@ See [[Eclipse, IntelliJ and other IDEs]] for more info on IDEs and how to integr
 
 ## jscl-maven-servlet-example
 
-This example has the JSCL servlet set up in the web.xml file, so there is no build time work to be done. The servlet will bundle everything at request time and serve it.
+This example has the JSCL servlet set up in the web.xml file, so there is no build time work to be done. The servlet will bundle everything at request time and serve it. For large codebases this is an inefficient way to serve javascript, as the servlet does not cache anything and will re-read and recalculate dependencies for every request.
 
 ## jscl-gradle-servlet-example
 
