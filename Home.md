@@ -1,4 +1,4 @@
-## Main areas in the Wiki:
+## Contents
 * [[Getting started]]
 * [[Usage scenarios]]
 * [[Eclipse, IntelliJ and other IDEs]]
