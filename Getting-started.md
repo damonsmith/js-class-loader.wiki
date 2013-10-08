@@ -12,7 +12,7 @@ Before you get into integrating it into your build, server or IDE, here are some
 
 * Step 4: copy the properties file into your current folder from here: https://github.com/damonsmith/js-class-loader/blob/master/js-class-loader/src/main/resources/js-class-loader-default.properties
 
-* Step 5: edit the properties file and just set the sourceFolders and the seedFiles options, don't worry about the rest just yet.
+* Step 5: edit the properties file and just set the sourcePaths option, don't worry about the rest just yet.
 
 * Step 6: run `java -jar ~/tmp/js-class-loader.jar --config=js-class-loader-default.properties`
 
