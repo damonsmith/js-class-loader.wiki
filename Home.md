@@ -5,6 +5,7 @@
 * [[Configuration]]
 * [[Example projects]]
 * [[Who is it aimed at?]]
+* [[Test list]]
 
 ## What is JS-Class-Loader?
 
