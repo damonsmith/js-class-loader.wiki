@@ -1,6 +1,7 @@
 ## Contents
 * [[Getting started]]
 * [[Usage scenarios]]
+* [[How it works]]
 * [[Eclipse, IntelliJ and other IDEs]]
 * [[Configuration]]
 * [[Example projects]]
