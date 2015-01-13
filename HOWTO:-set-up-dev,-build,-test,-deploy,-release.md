@@ -39,6 +39,19 @@ edit your `~/.m2/settings.xml` file, make sure you have the following
       <password>your-sonatype-jira-pwd</password>
     </server>
   </servers>
+  <profiles>
+    <profile>
+      <id>javadoc-fix</id>
+      <properties>
+        <maven.javadoc.failOnError>false</maven.javadoc.failOnError>
+      </properties>
+    </profile>
+  </profiles>
+
+  <activeProfiles>
+    <activeProfile>javadoc-fix</activeProfile>
+  </activeProfiles>
+
 </settings>
 ```
 Then also make sure you have a published gpg key. This is a bit out of scope for this doc but try signing something with `gpg -ab some.file.txt` and see if that works.
